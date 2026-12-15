@@ -1,0 +1,22 @@
+node_modules
+.env
+.env.*
+.DS_Store
+out
+
+# Everything made with the studio stays on this computer. `npm run setup` creates empty versions from templates/
+/ideas/
+/scripts/
+/drafts/
+/output/
+/archived/
+/research/
+/my-style/
+/footage/
+/public/footage/
+/public/shots/
+/identity/profiles.md
+CLAUDE.local.md
+
+# Speech-to-text program and models (about 720 MB): see README, "Setup on a new computer"
+/tools/whisper/

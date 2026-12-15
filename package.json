@@ -1,0 +1,36 @@
+{
+  "name": "wouroud-dev",
+  "version": "0.1.0",
+  "description": "Content studio for @its.wouroud.dev: ideas, scripts, video editing and carousels for Instagram, TikTok and LinkedIn",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "setup": "node tools/setup.mjs",
+    "studio": "node app/server.mjs",
+    "dev": "remotion studio",
+    "trends": "node tools/trends.mjs",
+    "edit": "node tools/edit.mjs",
+    "render": "node tools/render.mjs",
+    "sfx": "node tools/sfx.mjs",
+    "test": "node --test tests/*.test.ts",
+    "lint": "eslint src && tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.543",
+    "pdf-lib": "1.17.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.543"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.543",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.12.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  }
+}
