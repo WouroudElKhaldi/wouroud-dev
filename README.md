@@ -2,6 +2,20 @@
 
 The content studio behind **@its.wouroud.dev** (Instagram, TikTok) and Wouroud El Khaldi on LinkedIn. Ideas, scripts, video editing, animated reels and carousels, made with Claude Code and Remotion.
 
+## Screenshots
+
+Sample posts and ideas.
+
+<p align="center">
+  <img src="docs/screenshots/ready-laptop.webp" width="74%" alt="Ready to post on a laptop" />
+  <img src="docs/screenshots/ready-phone.webp" width="22%" alt="Ready to post on a phone" />
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/schedule-laptop.webp" width="74%" alt="The schedule on a laptop" />
+  <img src="docs/screenshots/schedule-phone.webp" width="22%" alt="The schedule on a phone" />
+</p>
+
 ## Open it
 Double-click `OPEN-STUDIO.cmd`: one plain page with the schedule, posts ready to copy, LinkedIn posts to fill in, your videos, ideas, numbers and scripts. It runs only on this computer (http://localhost:4848), edits the same files as Claude, and never posts anything.
 
