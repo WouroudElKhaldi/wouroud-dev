@@ -28,6 +28,7 @@ Double-click `OPEN-STUDIO.cmd`: one plain page with the schedule, posts ready to
 | A reel without filming | "Make a faceless reel about X" |
 | A LinkedIn post | "Interview me for a LinkedIn post" (5 quick questions, then it writes) |
 | A carousel | "Make a carousel about X" |
+| Posts from a lesson you studied | "Plan my lessons" (see `ideas/from-lessons.md`) |
 | To learn from your numbers | "Here are my numbers" + screenshots |
 
 ## Folders

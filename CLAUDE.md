@@ -2,7 +2,7 @@
 
 Content studio for Wouroud El Khaldi's own accounts: Instagram and TikTok (@its.wouroud.dev) and LinkedIn. Topics: software engineering, UI/UX, AI, beginner advice, a developer's daily life, and ADHD humour. Folder map and commands: README.md.
 
-1. **New piece → `dev-post` skill. Raw video to edit → `dev-edit` skill.** One folder name per piece (`short-name`, no numbers) in `scripts/`, `drafts/` and `output/`. Talk about pieces by topic.
+1. **New piece → `dev-post` skill. Raw video to edit → `dev-edit` skill. Lessons Wouroud studied → `lesson-plan` skill.** One folder name per piece (`short-name`, no numbers) in `scripts/`, `drafts/` and `output/`. Talk about pieces by topic.
 2. **Wouroud's stories are told by Wouroud.** Never invent an experience, feeling, number, client or date. Facts you may use: `my-style/facts-about-me.md`. Anything else personal: ask, or leave a `[YOU: ...]` blank. A post with a blank is not finished.
 3. **Read `my-style/voice.md` and `my-style/preferences.md` before writing.** LinkedIn also: `my-style/linkedin-playbook.md`.
 4. **Every claim is checked.** Tech: official docs or the real code, opened now, never from memory. News: read the source itself, not the headline, and write its date in the script. ADHD: only `research/adhd-facts.md`.

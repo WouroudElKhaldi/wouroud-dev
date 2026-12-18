@@ -14,7 +14,7 @@ setup();
 const PORT = Number(process.env.PORT || 4848);
 const LINKEDIN = "scripts/linkedin-first-two-weeks.md";
 const NUMBERS = "research/numbers.csv";
-const DOCS = { Scripts: "scripts", Plans: "ideas", "My style": "my-style", Identity: "identity", Research: "research", Trends: "research/trends" };
+const DOCS = { Scripts: "scripts", Plans: "ideas", "From lessons": "ideas/lessons", "My style": "my-style", Identity: "identity", Research: "research", Trends: "research/trends" };
 const VIDEO = /\.(mp4|mov|m4v|webm|mkv)$/i;
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8", ".woff2": "font/woff2", ".png": "image/png", ".jpg": "image/jpeg", ".mp4": "video/mp4", ".mov": "video/quicktime", ".webm": "video/webm", ".pdf": "application/pdf" };
 
